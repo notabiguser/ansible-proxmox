@@ -24,8 +24,8 @@ jobs:
         with:
           python-version: "3.14"
 
-      - name: Install ansible-lint
-        run: python -m pip install ansible-lint
+      - name: Install ansible and ansible-lint
+        run: python -m pip install ansible ansible-lint
 
       - name: Run ansible-lint
-        run: ansible-lint .
+        run: ansible-lint --offline .
