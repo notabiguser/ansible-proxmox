@@ -24,8 +24,8 @@ jobs:
         with:
           python-version: "3.14"
 
-      - name: Install ansible and ansible-lint
-        run: python -m pip install "ansible>=15.1.0" "ansible-lint>=26.11.1"
+      - name: Install development dependencies
+        run: python -m pip install -r requirements-dev.txt
 
       - name: Run ansible-lint
         run: ansible-lint --offline .
